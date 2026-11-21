@@ -1,5 +1,4 @@
-{ slib, ... }:
-{
+{ slib, ... }: {
   title = "Separate development inputs into their own `dev` flake to avoid redundant dependencies";
   date = "2026-08-20";
   content = ''

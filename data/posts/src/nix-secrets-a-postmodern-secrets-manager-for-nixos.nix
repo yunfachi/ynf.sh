@@ -1,5 +1,4 @@
-{ slib, ... }:
-{
+{ slib, ... }: {
   title = "nix-secrets - a postmodern secrets manager for NixOS";
   date = "2026-08-08";
   content = ''

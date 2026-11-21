@@ -52,12 +52,7 @@
           let
             path = lib.optionalString (prefix != "") "${prefix}${sep}" + name;
           in
-          if builtins.isAttrs value then
-            func path sep value
-          else
-            {
-              "${path}" = value;
-            }
+          if builtins.isAttrs value then func path sep value else { "${path}" = value; }
         ) attrs;
     in
     func "";
@@ -88,7 +83,8 @@
 
   styledAnchor = url: slib.anchorNewTab url (lib.removePrefix "https" url);
 
-  link = id: content: ''<span class="link-gutter"><a href="#${id}" id="${id}">${content}</a> </span>'';
+  link =
+    id: content: ''<span class="link-gutter"><a href="#${id}" id="${id}">${content}</a> </span>'';
 
   question = id: slib.link "q-${id}" "?";
   answer = id: slib.link "a-${id}" ">";

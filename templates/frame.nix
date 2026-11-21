@@ -1,4 +1,4 @@
-_: name: content: ''
+_: { name, content }: ''
   <div class="frame">
   <p>-----BEGIN ${name}-----</p>
 

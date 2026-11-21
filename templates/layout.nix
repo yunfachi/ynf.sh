@@ -1,13 +1,12 @@
-{
-  templates,
-  ...
-}:
-content: ''
-  <div class="text">${templates.nav}
+{ templates, ... }: { content, ... }: ''
+  <div class="text">${templates.nav { }}
 
-  ${templates.frame "YUNFACHI WEBSITE" content}
+  ${templates.frame {
+    name = "YUNFACHI WEBSITE";
+    inherit content;
+  }}
 
-  ${templates.footer}
+  ${templates.footer { }}
   </div>
 
   <div class="logo"></div>

@@ -5,7 +5,7 @@
   slib,
   ...
 }:
-''
+_: ''
   <p>
   Evaluated with Nix ${builtins.nixVersion} on ${system}
   <br>
