@@ -10,6 +10,8 @@
     src: url("/assets/font-italic.ttf");
 }
 
+@view-transition { navigation: auto; }
+
 * {
     box-sizing: border-box;
     font-family: "Terminus Bold", monospace;
